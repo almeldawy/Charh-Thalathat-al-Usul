@@ -101,3 +101,4 @@ article h4{font-size:1.02em;color:var(--green);margin:1.3em 0 .4em;font-style:it
 
 .lem{color:var(--head)}article h3{font-size:1.06em;margin:1.9em 0 .5em;padding-left:12px;border-left:3px solid var(--gold2);line-height:1.35}
 .charh{display:flex;align-items:center;gap:12px;margin:30px 0 14px;break-after:avoid}.charh span{font-size:.78em;font-weight:700;letter-spacing:.03em;color:var(--page);background:var(--gold);border-radius:20px;padding:1px 14px;white-space:nowrap}.charh:after{content:"";flex:1;height:1px;background:var(--gold);opacity:.45}.charh+h3{margin-top:.9em}
+article p:not([class]),article p.it,.tr,#pop p,#pop .tr{text-align:justify;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}.ar:not(.poem):not([style*=center]){text-align:justify;text-align-last:right}.ref{text-align:left}article p.it{padding-left:1.5em;position:relative;margin:.35em 0}article p.it:not(.n):before{content:"–";position:absolute;left:.3em;color:var(--gold)}
